@@ -1,0 +1,6 @@
+@ERPZohoIntegrationHub_HostAddress = http://localhost:5222
+
+GET {{ERPZohoIntegrationHub_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
